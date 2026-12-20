@@ -41,6 +41,9 @@ html {
   font-family: 'Fira Sans Condensed', sans-serif;
   font-size: var(--font-size-default);
   background-color: #1b1919;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 h1,
@@ -140,7 +143,7 @@ input[type='checkbox']:checked + span::after {
   margin: 1px;
   inline-size: calc(100% - 2px);
   block-size: calc(100% - 2px);
-  background-color: var(--color-white);`r`n  display: flex;`r`n  justify-content: center;`r`n  align-items: center;
+  background-color: var(--color-white);
 }
 
 .content {
