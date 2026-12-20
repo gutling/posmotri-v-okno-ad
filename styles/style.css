@@ -21,7 +21,7 @@
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
   white-space: nowrap;
-} 
+}
 
 *,
 *::before,
@@ -140,13 +140,7 @@ input[type='checkbox']:checked + span::after {
   margin: 1px;
   inline-size: calc(100% - 2px);
   block-size: calc(100% - 2px);
-  background-color: var(--color-white);
-}
-
-.page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  background-color: var(--color-white);`r`n  display: flex;`r`n  justify-content: center;`r`n  align-items: center;
 }
 
 .content {
@@ -245,7 +239,7 @@ input[type='checkbox']:checked + span::after {
 }
 
 .content__video-card-description {
-  margin-top: 0.33em;  
+  margin-top: 0.33em;
   line-height: var(--line-height-card-description);
 }
 
@@ -266,7 +260,7 @@ input[type='checkbox']:checked + span::after {
 
 .button:active,
 .content__card-link:active {
-  background-color: var(--color-gray); 
+  background-color: var(--color-gray);
 }
 
 .button:focus,
